@@ -2,32 +2,29 @@
   "name": "next-cohesive-colors",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@11.23.0",
+  "packageManager": "pnpm@12.16.1",
   "engines": {
     "node": ">=20.9.0"
   },
   "scripts": {
     "dev": "echo 'Local:         http://localhost:3001/cohesive-colors' && next dev -p 3001",
     "build": "next build",
-    "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-    "@ctrl/tinycolor": "^4.2.0",
+    "@ctrl/tinycolor": "^4.2.2",
     "@hello-pangea/color-picker": "^3.2.2",
-    "@next/third-parties": "16.3.2",
+    "@next/third-parties": "16.4.3",
     "color-blend": "^4.0.0",
-    "jbx": "^2.15.0",
-    "next": "16.3.2",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "jbx": "^2.16.1",
+    "next": "16.4.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "26.3.0",
-    "@types/react": "19.2.18",
-    "@types/react-dom": "19.2.5",
-    "eslint": "9.39.5",
-    "eslint-config-next": "16.3.2",
-    "typescript": "6.0.2"
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2"
   }
 }

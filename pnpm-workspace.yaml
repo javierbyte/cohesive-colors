@@ -1,8 +1,2 @@
-allowBuilds:
-  unrs-resolver: true
 minimumReleaseAgeExclude:
   - jbx
-updateConfig:
-  ignoreDependencies:
-    - eslint
-    - typescript
